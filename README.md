@@ -1,4 +1,4 @@
-<h3 align="center">Senior Full-Stack Developer, <a href="https://github.com/open-genes">@OpenGenes</a> Co-Founder and maintainer</h3>
+<h3 align="center">Senior Full-Stack Developer, <a href="https://github.com/open-genes">@OpenGenes</a> Co-Founder and maintainer, author of <a href="https://www.npmjs.com/package/ng-cross-control-validation" target="_blank">ng-cross-control-validation</a></h3>
 <div align="center"><a href="https://www.linkedin.com/in/constantine-rafikov/" target="blank">LinkedIn</a> | <a href="https://t.me/tina_argentina" target="blank">Telegram</a></div>
 
 Tina (she/her) 🏳️‍⚧️ (ex: Constantine, same person)
@@ -8,19 +8,20 @@ Tina (she/her) 🏳️‍⚧️ (ex: Constantine, same person)
 #### Web
 `JavaScript`
 `TypeScript`
-`Angular 18`
+`Angular 21`
 `RxJS`
 `NgRx`
 `Angular Material`
 `Angular CDK`
 `Jasmine` 
 `Jest` 
-`Backstop.js`
 `Playwright`
 `Node`
 `Express`
 `MongoDB`
 `MySQL`
+`Postgres`
+`Supabase`
 `HTML5`
 `CSS3`
 `SASS/SCSS`
@@ -34,6 +35,7 @@ Tina (she/her) 🏳️‍⚧️ (ex: Constantine, same person)
 `Prototyping`
 `Vector graphics`
 `Atlassian ecosystem`
+`Backstop.js`
 `bash`
 `Basic Python skills`
 `Jupyter/Colab`

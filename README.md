@@ -1,7 +1,7 @@
 <h3 align="center">Senior Full-Stack Developer, <a href="https://github.com/open-genes">@OpenGenes</a> Co-Founder and maintainer, author of <a href="https://www.npmjs.com/package/ng-cross-control-validation" target="_blank">ng-cross-control-validation</a></h3>
 <div align="center"><a href="https://www.linkedin.com/in/constantine-rafikov/" target="blank">LinkedIn</a> | <a href="https://t.me/tina_argentina" target="blank">Telegram</a></div>
 
-Tina (she/her) 🏳️‍⚧️ (ex: Constantine, same person)
+Tina (she/her) 🏳️‍⚧️
 
 ### Current Stack
 
@@ -47,9 +47,9 @@ Tina (she/her) 🏳️‍⚧️ (ex: Constantine, same person)
 
 ### About Me
 
-- Transhumanist and longevity activist
+- I'm a trans woman, a feminist and a longevity activist
 - I have more then seven years of experience as a Fullstack/Frontend Engineer (MEAN)
-- My priority is contributing to the biology of aging and longevity science
+- My priority in tech is contributing to the biology of aging and longevity science
 
 I'm developing and maintaining **Open Genes**, an open-source, non-commercial biological database of human genes associated with aging and lifespan. After our publication in the *Nucleic Acids Research* journal, Open Genes has received recognition from the scientific community and notable scientists in this field.
 

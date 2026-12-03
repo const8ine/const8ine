@@ -1,5 +1,5 @@
 <h3 align="center">Senior Full-Stack Developer, <a href="https://github.com/open-genes">@OpenGenes</a> Co-Founder and maintainer, author of <a href="https://www.npmjs.com/package/ng-cross-control-validation" target="_blank">ng-cross-control-validation</a></h3>
-<div align="center"><a href="https://www.linkedin.com/in/constantine-rafikov/" target="blank">LinkedIn</a> | <a href="https://t.me/tina_argentina" target="blank">Telegram</a></div>
+<div align="center"><a href="https://www.linkedin.com/in/tina-rafikov/" target="blank">LinkedIn</a> | <a href="https://t.me/tina_argentina" target="blank">Telegram</a></div>
 
 Tina (she/her) 🏳️‍⚧️
 
